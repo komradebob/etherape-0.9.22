@@ -1,0 +1,90 @@
+/* EtherApe
+ * Copyright (C) 2001 Juan Toledo, Riccardo Ghetta
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation; either version 2 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program; if not, see <http://www.gnu.org/licenses/>.
+ */
+
+#ifndef ETHERAPE_GLOBALS_H
+#define ETHERAPE_GLOBALS_H
+
+/* Timer update period to keep the appdata.now timestamp
+ * current when packet rates are low during a live
+ * capture or when using a strict capture filter.
+ */
+#ifndef NOWTIMEUPDATE
+#define NOWTIMEUPDATE  500	/* in milliseconds */
+#endif
+
+#include "common.h"
+#include <glib/gprintf.h>
+#include <gtk/gtk.h>
+
+/* Variables */
+
+struct appdata_struct
+{
+  GtkBuilder *xml;
+  GtkWidget *app1;              /* Pointer to the main app window */
+  GtkStatusbar *statusbar;        /* Main window statusbar */
+
+  struct timeval now; /* Where in packet-capture time we are */
+  
+  gchar *itf_file;            /* fullspec of xml glade file */
+  gchar *export_file;           /* file to export to */
+  gchar *export_file_final;     /* file to export to at end of replay */
+  gchar *export_file_signal;    /* file to export to at receipt of usr1 */
+  apemode_t mode;               /* Mode of operation. Can be
+                                 * T.RING/FDDI/ETHERNET, IP or TCP */
+
+  gint node_limit;              /* Max number of nodes to show. If <0 it's not
+                                 * limited */
+
+  struct
+  {
+    enum
+    {
+      ST_FILE, ST_LIVE,
+    } type;
+    union
+    {
+      gchar *interface; /* Network interface to listen to */
+      gchar *file;      /* Capture file to read from */
+    };
+  } source;
+
+  GLogLevelFlags debug_mask;    /* debug mask active */
+
+  gulong min_delay;    /* min packet distance when replaying a file */
+  gulong max_delay;    /* max packet distance when replaying a file */
+  gboolean stationary_layout;   /* if true, use stationary layout */
+
+  unsigned long n_packets;      /* Number of total packets received */
+  glong total_mem_packets;      /* Number of packets currently in memory */
+  gboolean request_dump;        /* if true, do an xml dump */
+
+  GPtrArray *column_patterns; /* Node-matching patterns for columnar-layout mode (-P flag) */
+};
+
+extern struct appdata_struct appdata;
+
+#define DEBUG_ENABLED  (appdata.debug_mask & G_LOG_LEVEL_DEBUG)
+#define INFO_ENABLED   (appdata.debug_mask & G_LOG_LEVEL_INFO)
+
+void appdata_init(struct appdata_struct *p);
+void appdata_clear_source(struct appdata_struct *p);
+gboolean appdata_init_builder(const gchar *builder_fname);
+void appdata_free(struct appdata_struct *p);
+
+
+#endif

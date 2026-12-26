@@ -1,0 +1,1253 @@
+# Georgian translation for etherape.
+# Copyright (C) 2026 etherape's authors.
+# This file is distributed under the same license as the etherape package.
+# Temuri Doghonadze <temuri.doghonadze@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: etherape 0.9.20\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-12 15:12+0200\n"
+"PO-Revision-Date: 2026-02-27 14:05+0100\n"
+"Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
+"Language-Team: Georgian <(nothing)>\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.8\n"
+
+#: src/appdata.c:83
+#, c-format
+msgid "Could not load interface file '%s'!: %s"
+msgstr "ჩატვირთვის შეცდომა ინტერფეისის ფაილისთვის '%s'!: %s"
+
+#: src/datastructs.c:385
+#, c-format
+msgid "%s protocol not supported (%s/%s)"
+msgstr "პროტოკოლი %s მხარდაჭერილი არაა (%s/%s)"
+
+#: src/diagram.c:270
+#, c-format
+msgid ""
+"Nodes: %d (on canvas: %d, shown: %u), Links: %d, Conversations: %ld, names "
+"%ld, protocols %ld. Total Packets seen: %lu (in memory: %ld, on list %ld). "
+"IP cache entries %ld. Canvas objs: %ld. Refreshed: %u ms"
+msgstr ""
+"კვანძები: %d (ტილოზე: %d, ნაჩვენებია: %u), კავშირები: %d, საუბრები: %ld, "
+"სახელები %ld, პროტოკოლები %ld. სულ ნანახი პაკეტები: %lu (მეხსიერებაში: %ld, "
+"სიაში %ld). IP კეშის ჩანაწერები %ld. ტილოს ობიექტები: %ld. განახლდა: %u მწმ"
+
+#: src/diagram.c:550
+#, c-format
+msgid "Bogus statspos_t (%d) pref.pcap_stats_pos"
+msgstr "ფიქტიური statspos_t (%d) pref.pcap_stats_pos"
+
+#: src/diagram.c:1060
+msgid "(Capture statistics unavailable in offline mode.)"
+msgstr "(ჩაწერის სტატისტიკა ხელმიუწვდომელია ქსელგარეშე რეჟიმში.)"
+
+#: src/diagram.c:1085
+#, c-format
+msgid "SIGUSR1 received: exporting to %s"
+msgstr "მიღებულია SIGUSR1: %s-ში გატანა"
+
+#: src/diagram.c:1342
+#, c-format
+msgid "Creating canvas_node: %s. Number of nodes %d"
+msgstr "იქმნება canvas_node: %s. კვანძების რაოდენობაა %d"
+
+#: src/diagram.c:1405
+msgid "Unknown value or node_size_variable"
+msgstr "უცნობი მნიშვნელობა, ან node_size_variable"
+
+#: src/diagram.c:1923
+msgid "Unknown value for link_size_variable"
+msgstr "არასწორი მნიშვნელობა ცვლადისთვის link_size_variable"
+
+#: src/diagram.c:1966
+#, c-format
+msgid "Link main protocol: %s"
+msgstr "კავშირის მთავარი პროტოკოლი: %s"
+
+#: src/diagram.c:1968
+msgid "Link main protocol: unknown"
+msgstr "კავშირის მთავარი პროტოკოლი: უცნობი"
+
+#: src/info_windows.c:110 src/info_windows.c:797 src/info_windows.c:803
+#, c-format
+msgid "We could not load the interface! (%s)"
+msgstr "ინტერფეისის ჩატვირთვა შეუძლებელია! (%s)"
+
+#: src/info_windows.c:118
+#, c-format
+msgid "Cannot create widget %s from file %s!"
+msgstr "ვერ შეიქმნა ვიჯეტი %s ფაილიდან %s!"
+
+#: src/info_windows.c:203
+msgid "No prot_name in on_prot_info_delete_event"
+msgstr "prot_name არ არსებობს on_prot_info_delete_event-ში"
+
+#: src/info_windows.c:209
+msgid "No prot_info_window in on_prot_info_delete_event"
+msgstr "prot_info_window არ არსებობს on_prot_info_delete_event-ში"
+
+#: src/info_windows.c:441 src/pref_dialog.c:539
+msgid "Protocol"
+msgstr "პროტოკოლი"
+
+#: src/info_windows.c:442
+msgid "Port"
+msgstr "პორტი"
+
+#: src/info_windows.c:443 src/node_windows.c:224
+msgid "Inst Traffic"
+msgstr "მყისი ტრაფიკი"
+
+#: src/info_windows.c:444 src/node_windows.c:225
+msgid "Accum Traffic"
+msgstr "დაგრ ტრაფიკი"
+
+#: src/info_windows.c:445 src/node_windows.c:226
+msgid "Avg Size"
+msgstr "საშ ზომა"
+
+#: src/info_windows.c:446 src/node_windows.c:227
+msgid "Last Heard"
+msgstr "ბოლოს მოსმენილი"
+
+#: src/info_windows.c:447 src/node_windows.c:228
+msgid "Packets"
+msgstr "პაკეტები"
+
+#: src/info_windows.c:932 src/info_windows.c:1015 src/info_windows.c:1016
+#: src/info_windows.c:1025 src/info_windows.c:1026
+msgid "Node timed out"
+msgstr "კვანძთან დაკავშირების ვადა ამოიწურა"
+
+#: src/info_windows.c:992
+msgid "B->A"
+msgstr "B->A"
+
+#: src/info_windows.c:993
+msgid "A->B"
+msgstr "A->B"
+
+#: src/info_windows.c:999
+msgid "Link timed out"
+msgstr "კავშირის მოლოდინის ვადა ამოიწურა"
+
+#: src/main.c:96
+msgid "don't display any node text identification"
+msgstr "კვანძის ტექსტური იდენტიფიკაცია არ გამოჩნდება"
+
+#: src/main.c:98
+msgid "replay packets from file"
+msgstr "პაკეტების გამეორება ფაილიდან"
+
+#: src/main.c:98
+msgid "<file to replay>"
+msgstr "<გასამეორებელი ფაილი>"
+
+#: src/main.c:100
+msgid "set capture filter"
+msgstr "ჩაჭერის ფილტრის დაყენება"
+
+#: src/main.c:100
+msgid "<capture filter>"
+msgstr "<ჩაჭერის ფილტრი>"
+
+#: src/main.c:102
+msgid "set interface to listen to"
+msgstr "მოსასმენი ინტერფეისის დაყენება"
+
+#: src/main.c:102
+msgid "<interface name>"
+msgstr "<ინტერფეისის სახელი>"
+
+#: src/main.c:104
+#, fuzzy
+#| msgid "export to named file at end of replay"
+msgid "export to named file at end of replay and exit"
+msgstr "მითითებულ ფაილში გატანა გამეორების ბოლოში"
+
+#: src/main.c:104 src/main.c:106
+msgid "<file to export to>"
+msgstr "<გასატანი ფაილი>"
+
+#: src/main.c:106
+msgid "export to named file on receiving USR1"
+msgstr "მითითებულ ფაილში გატანა USR1-ის მიღებისას"
+
+#: src/main.c:108
+msgid "Manually position nodes based on File"
+msgstr "კვანძების ხელით განლაგება ფაილზე დაყრდნობით"
+
+#: src/main.c:108
+msgid "<list of nodes and their columns>"
+msgstr "<კვანძებისა და მისი სვეტების სია>"
+
+#: src/main.c:110
+msgid "don't move nodes around (deprecated)"
+msgstr "კვანძები არ გადაადგილდეს (მოძველებულია)"
+
+#: src/main.c:112
+msgid "limits nodes displayed"
+msgstr "ზღუდავს ნაჩვენებ კვანძებს"
+
+#: src/main.c:112
+msgid "<number of nodes>"
+msgstr "<კვანძების რიცხვი>"
+
+#: src/main.c:114
+msgid "mode of operation"
+msgstr "ოპერაციის რეჟიმი"
+
+#: src/main.c:114
+msgid "<link|ip|tcp>"
+msgstr "<კავშირი|ip|tcp>"
+
+#: src/main.c:116
+msgid "don't convert addresses to names"
+msgstr "მისამართების სახელებში გადაყვანა არ მოხდება"
+
+#: src/main.c:118
+msgid "Disable informational messages"
+msgstr "საინფორმაციო შეტყობინებების გამორთვა"
+
+#: src/main.c:120
+msgid "minimum packet delay in ms for reading capture files [cli only]"
+msgstr ""
+"მინიმალური პაკეტის დაყოვნება მწმ-ში ჩაწერის ფაილების წასაკითხად [მხოლოდ cli]"
+
+#: src/main.c:121 src/main.c:124
+msgid "<delay>"
+msgstr "<დაყოვნება>"
+
+#: src/main.c:123
+msgid "maximum packet delay in ms for reading capture files [cli only]"
+msgstr ""
+"მაქსიმალური პაკეტის დაყოვნება მწმ-ში ჩაწერის ფაილების წასაკითხად [მხოლოდ cli]"
+
+#: src/main.c:126
+msgid "uses the named libglade file for widgets"
+msgstr "იყენებს libglade-ის ფაილს ვიჯეტებისთვის"
+
+#: src/main.c:126
+msgid "<glade file>"
+msgstr "<glade-ის ფაილი>"
+
+#: src/main.c:128
+msgid ""
+"calculate statistics, but don't display nodes. If replaying, exit at end "
+"[cli only]"
+msgstr ""
+"სტატისტიკის გამოთვლა, მაგრამ კვანძების არგამოტანა. გამეორების შემთხევაში, "
+"ბოლოს პროგრამა მუშაობას დაასრულებს [მხოლოდ cli]"
+
+#: src/main.c:130
+msgid "run as the given user"
+msgstr "გაშვება მითითებული მომხმარებლით"
+
+#: src/main.c:130
+msgid "<username>"
+msgstr "<მომხმარებლისსახელი>"
+
+#: src/main.c:216
+msgid "Unrecognized mode. Do etherape --help for a list of modes"
+msgstr "უცნობი რეჟიმი. რეჟიმების სიისთვის გაუშვით etherape --help"
+
+#: src/main.c:303
+msgid "DNS resolver initialization failed"
+msgstr "DNS-ის ამომხსნელის ინიციალიზაცია ჩავარდა"
+
+#: src/main.c:316
+msgid ""
+"Obsolete setting found.\n"
+"Please review and save your preferences to upgrade"
+msgstr ""
+"აღმოჩენილია მოძველებული პარამეტრი.\n"
+"განახლებისთვის განიხილეთ და შეინახეთ თქვენი პარამეტრები"
+
+#: src/main.c:362
+#, c-format
+msgid "Invalid position-file line: %s"
+msgstr "არასწორი პოზიციის ფაილის ხაზი: %s"
+
+#: src/main.c:366
+#, c-format
+msgid "Column number %ld out of range"
+msgstr "სვეტი ნომრით %ld შუალედს გარეთაა"
+
+#: src/main.c:390
+#, c-format
+msgid "Failed to read position file %s: %s"
+msgstr "წაკითხვის შეცდომა პოზიციის ფაილისთვის %s: %s"
+
+#: src/menus.c:93
+#, c-format
+msgid "get_interface result: '%s'"
+msgstr "ინტერფეისის მიღების შედეგი: '%s'"
+
+#: src/menus.c:95
+msgid "No suitables interfaces for capture have been found"
+msgstr "ჩაწერისთვის შესაბამისი ინტერფეისები აღმოჩენილი არაა"
+
+#: src/menus.c:109
+msgid "Available interfaces for capture:"
+msgstr "ხელმისაწვდომი ინტერფეისები ჩასაჭერად:"
+
+#: src/menus.c:148
+msgid "Open Capture File"
+msgstr "ჩაჭერის ფაილის გახსნა"
+
+#: src/menus.c:151 src/menus.c:181 src/menus.c:188
+msgid "_Cancel"
+msgstr "გაუ_ქმება"
+
+#: src/menus.c:152 glade/etherape.ui:203
+msgid "_Open"
+msgstr "_გახსნა"
+
+#: src/menus.c:178
+msgid "Export to XML File"
+msgstr "გატანა XML ფაილში"
+
+#: src/menus.c:182 src/menus.c:189
+msgid "_Save"
+msgstr "_შენახვა"
+
+#: src/menus.c:185
+#, fuzzy
+#| msgid "Export to XML File"
+msgid "Export to JSON File"
+msgstr "გატანა XML ფაილში"
+
+#: src/menus.c:234
+#, c-format
+msgid "Capture interface set to %s in GUI"
+msgstr "ჩაწერის ინტერფეისი GUI-ში დაყენებულია %s-ზე"
+
+#: src/menus.c:260
+msgid "Unsupported mode in on_mode_radio_activate"
+msgstr "მხარდაუჭერელი რეჟიმი on_mode_radio_activate-ში"
+
+#: src/menus.c:287
+#, c-format
+msgid "Mode set to %s in GUI"
+msgstr "რეჟიმი GUI-ში დაყენებულია %s-ზე"
+
+#: src/menus.c:411
+msgid "-unknown-"
+msgstr "-უცნობი-"
+
+#: src/menus.c:472
+msgid "Status already PLAY at gui_start_capture"
+msgstr "სტატუსი უკვე წარმოადგენს PLAY-ს gui_start_capture-ში"
+
+#: src/menus.c:475
+#, c-format
+msgid "Unexpected status at gui_start_capture: %d"
+msgstr "მოულოდნელი სტატუსი gui_start_capture-ში: %d"
+
+#: src/menus.c:507 src/menus.c:537
+#, c-format
+msgid "Invalid mode: %d"
+msgstr "არასწორი რეჟიმი: %d"
+
+#: src/menus.c:516
+msgid "Reading data from "
+msgstr "მონაცემების წაკითხვა საიდან "
+
+#: src/menus.c:523 src/menus.c:632
+msgid "default interface"
+msgstr "ნაგულისხმევი ინტერფეისი"
+
+#: src/menus.c:528
+msgid " in Data Link mode"
+msgstr " მონაცემთა კავშირის რეჟიმში"
+
+#: src/menus.c:531
+msgid " in IP mode"
+msgstr " IP რეჟიმში"
+
+#: src/menus.c:534
+msgid " in TCP mode"
+msgstr " TCP რეჟიმში"
+
+#: src/menus.c:546
+msgid "Diagram started"
+msgstr "დიაგრამა დაიწყო"
+
+#: src/menus.c:566
+msgid "Paused"
+msgstr "შეჩერებულია"
+
+#: src/menus.c:568
+msgid "Diagram paused"
+msgstr "დიაგრამა შეჩერებულია"
+
+#: src/menus.c:584
+#, c-format
+msgid "Replay from file '%s' completed."
+msgstr "გამეორება ფაილიდან '%s' დასრულდა."
+
+#: src/menus.c:625
+msgid "Ready to capture from "
+msgstr "ჩაჭერისტვის მზად ვარ ინტერფეისიდან "
+
+#: src/menus.c:637
+msgid "Diagram stopped"
+msgstr "დიაგრამა გაჩერდა"
+
+#: src/node_windows.c:222
+msgid "Name"
+msgstr "სახელი"
+
+#: src/node_windows.c:223
+msgid "Address"
+msgstr "მისამართი"
+
+#: src/pref_dialog.c:296
+#, c-format
+msgid "Adjustment value: %g. Radius multiplier %g"
+msgstr "გასწორების მნიშვნელობა: %g. რადიუსის მამრავლი %g"
+
+#: src/pref_dialog.c:305
+#, c-format
+msgid "Adjustment value: %g. Inner ring scale %g"
+msgstr "გასწორების მნიშვნელობა: %g. შიდა რგოლის მასშტაბი %g"
+
+#: src/pref_dialog.c:535
+msgid "Color"
+msgstr "ფერი"
+
+#: src/preferences.c:400
+#, c-format
+msgid "Preferences saved to %s"
+msgstr "პარამეტრები შენახულია %s-ში"
+
+#: src/preferences.c:404
+#, c-format
+msgid "Error saving preferences to '%s': %s"
+msgstr "პარამეტრების '%s'-ში ჩაწერის შეცდომა: %s"
+
+#: src/capture/capctl.c:88 src/capture/capctl.c:121
+msgid "Failed to receive message from packet-capture process"
+msgstr "პაკეტის ჩამჭერი პროცესიდან შეტყობინების მიღების შეცდომა"
+
+#: src/capture/capctl.c:97
+msgid "Failed to send message to packet-capture process"
+msgstr "პაკეტის ჩამჭერი პროცესისთვის შეტყობინების გაგზავნის შეცდომა"
+
+#: src/capture/capctl.c:103
+msgid "Failed to receive packet from packet-capture process"
+msgstr "პაკეტის ჩამჭერი პროცესიდან პაკეტის მიღება ჩავარდა"
+
+#: src/capture/capctl.c:130
+#, c-format
+msgid "Failed to set %s environment variable to '%s': %s"
+msgstr "გარემოს ცვლადის %s მნიშვნელობაზე '%s' დაყენება ჩავარდა: %s"
+
+#: src/capture/capctl.c:142
+#, c-format
+msgid "Unknown user '%s'"
+msgstr "უცნობი მომხმარებელი '%s'"
+
+#: src/capture/capctl.c:147
+#, c-format
+msgid "Failed to switch to user '%s' (uid=%lu, gid=%lu): %s"
+msgstr "მომხმარებელზე '%s' გადართვა ჩავარდა (uid=%lu, gid=%lu): %s"
+
+#: src/capture/capctl.c:296
+msgid "no capture interface specified, capture aborted"
+msgstr "ჩაწერის ინტერფეისი მითითებული არაა. ჩაწერა შეწყდება"
+
+#: src/capture/capctl.c:452
+#, c-format
+msgid ""
+"%s uses unsupported link type %d, cannot proceed.  Please choose another "
+"source."
+msgstr ""
+"%s იყენებს მხარდაუჭერელი კავშირის ტიპს %d. გაგრძელება შეუძლებელია.  აირჩიეთ "
+"სხვა წყარო."
+
+#: src/capture/capctl.c:463
+msgid ""
+"This device does not support link-layer mode.  Please use IP or TCP modes."
+msgstr ""
+"ამ მოწყობილობას კავშირის ფენის რეჟიმის მხარდაჭერა არ გააჩნია.  გამოიყენეთ "
+"IP, ან TCP რეჟიმები."
+
+#: src/names/names.c:109
+#, c-format
+msgid ""
+"not enough captured data, terminating protocol decode for '%s' (level %d)"
+msgstr ""
+"არასაკმარისი ჩაწერილი მონაცემები. პროტოკოლის დეკოდირება '%s'-ისთვის შეწყდება "
+"(დონე %d)"
+
+#: src/names/names.c:113
+#, c-format
+msgid "not enough captured data, terminating protocol decode at level %d"
+msgstr ""
+"არასაკმარისი ჩაწერილი მონაცემები. პროტოკოლის დეკოდირება შეწყდება დონეზე %d"
+
+#: src/names/names.c:221
+msgid "Unsupported ape mode in fill_node_id"
+msgstr "ape-ის მხარდაუჭერელი რეჟიმი in fill_node_id-ში"
+
+#: src/stats/decode_proto.c:192
+#, c-format
+msgid "Link type is %s"
+msgstr "კავშირის ტიპია %s"
+
+#: src/stats/decode_proto.c:257
+msgid "Data link entry not initialized"
+msgstr "მონაცემთა კავშირის ჩანაწერი ინიციალიზებული არაა"
+
+#: src/stats/decode_proto.c:556
+msgid "Radiotap:captured size too small, packet discarded"
+msgstr "Radiotap:ჩაწერილი ზომა მეტისმეტად პატარაა. პაკეტი უგულებელყოფილია"
+
+#: src/stats/decode_proto.c:584
+msgid "PPI:captured size too small, packet discarded"
+msgstr "PPI:ჩაწერილი ზომა მეტისმეტად პატარაა. პაკეტი უგულებელყოფილია"
+
+#: src/stats/decode_proto.c:612
+#, c-format
+msgid "PPI:unsupported link type %u, packet discarded"
+msgstr "PPI:მხარდაუჭერელი კავშირის ტიპი %u. პაკეტი უგულებელყოფილია"
+
+#: src/stats/decode_proto.c:690
+msgid "wlan:captured size too small (less than 10 bytes), packet discarded"
+msgstr ""
+"wlan:ჩაწერილი ზომა მეტისმეტად პატარაა(10 ბაიტზე ნაკლები). პაკეტი "
+"უგულებელყოფილია"
+
+#: src/stats/decode_proto.c:713
+#, c-format
+msgid "Invalid tofromds field in WLAN packet: 0x%x"
+msgstr "არასწორი ველი tofromds WLAN-ის პაკეტში: 0x%x"
+
+#: src/stats/decode_proto.c:743 src/stats/decode_proto.c:772
+#, c-format
+msgid "wlan:captured size too small (read %u, needed %u), packet discarded"
+msgstr ""
+"wlan: ჩაწერილი ზომა მეტისმეტად პატარაა(წავიკითხე: %u. საჭიროა: %u). პაკეტი "
+"უგულებელყოფილია"
+
+#: src/stats/decode_proto.c:756
+#, c-format
+msgid "wlan:captured size too small (read %u, needed %u), RTS packet discarded"
+msgstr ""
+"wlan: ჩაწერილი ზომა მეტისმეტად პატარაა(წავიკითხე: %u. საჭიროა: %u). RTS "
+"პაკეტი უგულებელყოფილია"
+
+#: src/stats/decode_proto.c:805
+#, c-format
+msgid "wlan:frame type 0x%x is reserved, decode aborted"
+msgstr "wlan: კადრის ტიპი 0x%x დაცულია. დეკოდირება შეწყდა"
+
+#: src/stats/decode_proto.c:809
+#, c-format
+msgid "wlan:unknown frame type 0x%x, decode aborted"
+msgstr "wlan: უცნობი კადრის ტიპი 0x%x. დეკოდირება შეწყდა"
+
+#: src/stats/links.c:274
+msgid "Queuing link for remove"
+msgstr "კავშირი რიგშია წასაშლელად"
+
+#: src/stats/links.c:330
+#, c-format
+msgid "New link: %s. Number of links %d"
+msgstr "ახალი კავშირი: %s. კავშირების რაოდენობა %d"
+
+#: src/stats/links.c:410
+#, c-format
+msgid "Updated links. Active links %d"
+msgstr "კავშირები განახლდა. აქტიური კავშირები %d"
+
+#: src/stats/node.c:109
+#, c-format
+msgid "New node: %s. Number of nodes %d"
+msgstr "ახალი კვანძი: %s. კვანძების რაოდენობა: %d"
+
+#: src/stats/node.c:133
+#, c-format
+msgid "delete node: %s. Number of nodes %d"
+msgstr "კვანძი წაიშალა: %s. კვანძების რაოდენობა: %d"
+
+#: src/stats/node.c:240
+#, c-format
+msgid "Queuing node '%s' for remove"
+msgstr "კვანძი '%s' წაშლის რიგშია"
+
+#: src/stats/node.c:544
+#, c-format
+msgid "Updated nodes. Active nodes %d"
+msgstr "კვანძები განახლდა. აქტიურია კვანძები %d"
+
+#: src/stats/node_id.c:69
+msgid "Unsupported ape mode in node_id_compare"
+msgstr "ape-ის მხარდაუჭერელი რეჟიმი node_id_compare-ში"
+
+#: src/stats/util.c:315
+#, c-format
+msgid "%ld\" ago"
+msgstr "%ld\"-ის წინ"
+
+#: src/stats/util.c:320
+#, c-format
+msgid "%ld'%ld\" ago"
+msgstr "%ld'%ld\"-ის წინ"
+
+#: glade/etherape.ui:12
+msgid "A Graphical Network Browser."
+msgstr "გრაფიკული ქსელის ბრაუზერი."
+
+#: glade/etherape.ui:43
+#, fuzzy
+#| msgid ""
+#| "Vincent van Adrighem <vincent@dirck.mine.nu>\n"
+#| "AlexL <alexl000@users.sourceforge.net>\n"
+#| "Christoph Brinkhaus <c.brinkhaus@t-online.de>\n"
+#| "Gôrkem Cetin <gorkem@gelecek.com.tr>\n"
+#| "Javier Fernandez-Sanguino Peña\n"
+#| "Chris Leick <c.leick@vollbio.de>\n"
+#| "Frederic Peters <fpeters@debian.org>\n"
+#| "Daniel Nylander\n"
+msgid ""
+"Vincent van Adrighem <vincent@dirck.mine.nu>\n"
+"AlexL <alexl000@users.sourceforge.net>\n"
+"Christoph Brinkhaus <c.brinkhaus@t-online.de>\n"
+"Gôrkem Cetin <gorkem@gelecek.com.tr>\n"
+"Javier Fernandez-Sanguino Peña\n"
+"Chris Leick <c.leick@vollbio.de>\n"
+"Frederic Peters <fpeters@debian.org>\n"
+"Daniel Nylander\n"
+"Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
+msgstr ""
+"Vincent van Adrighem <vincent@dirck.mine.nu>\n"
+"AlexL <alexl000@users.sourceforge.net>\n"
+"Christoph Brinkhaus <c.brinkhaus@t-online.de>\n"
+"Gôrkem Cetin <gorkem@gelecek.com.tr>\n"
+"Javier Fernandez-Sanguino Peña\n"
+"Chris Leick <c.leick@vollbio.de>\n"
+"Frederic Peters <fpeters@debian.org>\n"
+"Daniel Nylander\n"
+
+#: glade/etherape.ui:181
+msgid "_File"
+msgstr "_ფაილი"
+
+#: glade/etherape.ui:229
+msgid "_Export"
+msgstr "_გატანა"
+
+#: glade/etherape.ui:255
+#, fuzzy
+#| msgid "Preferences (Ctrl-P)"
+msgid "_Preferences"
+msgstr "მორგება (Ctrl-P)"
+
+#: glade/etherape.ui:287
+msgid "_Quit"
+msgstr ""
+
+#: glade/etherape.ui:304
+msgid "_Capture"
+msgstr "_ჩაჭერა"
+
+#: glade/etherape.ui:313
+msgid "_Mode"
+msgstr "რეჟი_მი"
+
+#: glade/etherape.ui:325
+msgid "_Link Layer"
+msgstr "კავშირის _ფენა"
+
+#: glade/etherape.ui:344
+msgid "_IP"
+msgstr "_IP"
+
+#: glade/etherape.ui:358
+msgid "_TCP"
+msgstr "_TCP"
+
+#: glade/etherape.ui:374
+msgid "_Interfaces"
+msgstr "_ინტერფეისები"
+
+#: glade/etherape.ui:413
+msgid "_Pause"
+msgstr "_შეჩერება"
+
+#: glade/etherape.ui:426
+msgid "St_op"
+msgstr "გაჩერება"
+
+#: glade/etherape.ui:445
+msgid "_View"
+msgstr "_ხედი"
+
+#: glade/etherape.ui:455
+msgid "_Protocols"
+msgstr "_პროტოკოლები"
+
+#: glade/etherape.ui:464
+msgid "_Nodes"
+msgstr "კვა_ნძები"
+
+#: glade/etherape.ui:479
+msgid "_Full Screen"
+msgstr "_სრული ეკრანი"
+
+#: glade/etherape.ui:490
+msgid "_Toolbar"
+msgstr "ხელსაწყოთა _პანელი"
+
+#: glade/etherape.ui:501
+msgid "_Legend"
+msgstr "_ახსნა"
+
+#: glade/etherape.ui:512
+msgid "_Status Bar"
+msgstr "_სტატუსის ზოლი"
+
+#: glade/etherape.ui:526
+msgid "Refresh"
+msgstr "განახლება"
+
+#: glade/etherape.ui:544
+msgid "Clear IP Cache"
+msgstr ""
+
+#: glade/etherape.ui:562
+msgid "_Help"
+msgstr "_დახმარება"
+
+#: glade/etherape.ui:610
+msgid "Start capture"
+msgstr "ჩაჭერის დაწყება"
+
+#: glade/etherape.ui:611
+msgid "Start"
+msgstr "დაწყება"
+
+#: glade/etherape.ui:625
+msgid "Next"
+msgstr "შემდეგი"
+
+#: glade/etherape.ui:640
+msgid "Pause capture"
+msgstr "ჩაჭერის შეჩერება"
+
+#: glade/etherape.ui:641
+msgid "Pause"
+msgstr "შეჩერება"
+
+#: glade/etherape.ui:656
+msgid "Stop capture"
+msgstr "ჩაჭერის გაჩერება"
+
+#: glade/etherape.ui:657
+msgid "Stop"
+msgstr "გაჩერება"
+
+#: glade/etherape.ui:682
+msgid "Preferences (Ctrl-P)"
+msgstr "მორგება (Ctrl-P)"
+
+#: glade/etherape.ui:683
+msgid "Pref."
+msgstr "მორგ."
+
+#: glade/etherape.ui:699
+msgid "Display the protocols window"
+msgstr "პროტოკოლების ფანჯრისჩვენება"
+
+#: glade/etherape.ui:700
+msgid "Prot."
+msgstr "პროტ."
+
+#: glade/etherape.ui:714 glade/etherape.ui:2054 glade/etherape.ui:2177
+#: glade/etherape.ui:2970
+msgid "Nodes"
+msgstr "კვანძები"
+
+#: glade/etherape.ui:778
+msgid "Protocols"
+msgstr "პროტოკოლები"
+
+#: glade/etherape.ui:829
+msgid "Select color"
+msgstr "აირჩიეთ ფერი"
+
+#: glade/etherape.ui:914
+msgid "Topmost recognized protocol"
+msgstr "ყველაზე ზედა ცნობილი პროტოკოლი"
+
+#: glade/etherape.ui:917
+msgid "Level 2 (Eg: ETH_II)"
+msgstr "დონე 2 (მაგ: ETH_II)"
+
+#: glade/etherape.ui:920
+msgid "Level 3 (Eg: IP)"
+msgstr "დონე 3 (მაგ: IP)"
+
+#: glade/etherape.ui:923
+msgid "Level 4 (Eg: TCP)"
+msgstr "დონე 4 (მაგ: TCP)"
+
+#: glade/etherape.ui:926
+msgid "Level 5 (Eg: HTTP)"
+msgstr "დონე 5 (მაგ: HTTP)"
+
+#: glade/etherape.ui:937
+msgid "Instant. traffic (In+Out)"
+msgstr "მყისი ტრაფიკი (შემ+გამ)"
+
+#: glade/etherape.ui:940
+msgid "Instant. traffic (Inbound)"
+msgstr "მყისი ტრაფიკი (შემომავალი)"
+
+#: glade/etherape.ui:943
+msgid "Instant. traffic (Outbound)"
+msgstr "მყისი ტრაფიკი (გამავალი)"
+
+#: glade/etherape.ui:946
+msgid "Instant. packets (In+Out)"
+msgstr "მყისი პაკეტები (შემ+გამ)"
+
+#: glade/etherape.ui:949
+msgid "Accum. traffic (In+Out)"
+msgstr "დაგრ ტრაფიკი (შემ+გამ)"
+
+#: glade/etherape.ui:952
+msgid "Accum. traffic (Inbound)"
+msgstr "დაგრ ტრაფიკი (შემომავალი)"
+
+#: glade/etherape.ui:955
+msgid "Accum. traffic (Outbound)"
+msgstr "დაგრ ტრაფიკი (გამავალი)"
+
+#: glade/etherape.ui:958
+msgid "Accum. packets (In+Out)"
+msgstr "დაგრ პაკეტები (შემ+გამ)"
+
+#: glade/etherape.ui:961
+msgid "Average pkt size (In+Out)"
+msgstr "საშუალო პაკეტის ზომა (შემ+გამ)"
+
+#: glade/etherape.ui:972
+msgid "(Off)"
+msgstr "(გამორთ)"
+
+#: glade/etherape.ui:975
+msgid "Upper left"
+msgstr "ზედა მარცხენა"
+
+#: glade/etherape.ui:978
+msgid "Upper right"
+msgstr "ზედა მარჯვენა"
+
+#: glade/etherape.ui:981
+msgid "Lower left"
+msgstr "ქვედა მარცხენა"
+
+#: glade/etherape.ui:984
+msgid "Lower right"
+msgstr "ქვედა მარჯვენა"
+
+#: glade/etherape.ui:995
+msgid "Linear"
+msgstr "წრფივი"
+
+#: glade/etherape.ui:998
+msgid "Logarithmic"
+msgstr "ლოგარითმული"
+
+#: glade/etherape.ui:1001
+msgid "Square Root"
+msgstr "კვადრატული ფესვი"
+
+#: glade/etherape.ui:1012
+msgid "XML"
+msgstr ""
+
+#: glade/etherape.ui:1015
+msgid "JSON"
+msgstr ""
+
+#: glade/etherape.ui:1021
+msgid "EtherApe: Preferences"
+msgstr "EtherApe: მორგება"
+
+#: glade/etherape.ui:1037
+msgid "Save"
+msgstr "შენახვა"
+
+#: glade/etherape.ui:1042
+msgid "Saves changes to preferences file"
+msgstr "ცვლილებების შენახვა პარამეტრების ფაილში"
+
+#: glade/etherape.ui:1059
+msgid "Confirm changes"
+msgstr "ცვლილებების დადასტურება"
+
+#: glade/etherape.ui:1076
+msgid "Cancel changes"
+msgstr "ცვლილებების გაუქმება"
+
+#: glade/etherape.ui:1119
+msgid "Protocol Stack _Level"
+msgstr "სტეკის პროტოკო_ლის დონე"
+
+#: glade/etherape.ui:1133
+msgid "Set what level of the protocol stack is displayed in the legend"
+msgstr "დააყენეთ, ახსნაში რომელი დონის პროტოკოლების ნაკრებია ნაჩვენები"
+
+#: glade/etherape.ui:1163
+msgid "The statistic used to compute node and link sizes"
+msgstr "კვანძისა და კავშირის ზომების გამოსათვლელად გამოყენებული სტატისტიკა"
+
+#: glade/etherape.ui:1165
+msgid "Size _Variable"
+msgstr "ც_ვლადის ზომა"
+
+#: glade/etherape.ui:1179
+msgid ""
+"Set the kind of instantaneous or accumulated traffic that the node radius "
+"indicates"
+msgstr ""
+"დააყენეთ მყისი, ან დაგროვებული ტრაფიკის ტიპი, რომელსაც კვანძის რადიუსი "
+"მიუთითებს"
+
+#: glade/etherape.ui:1210
+msgid "_Inner Ring Scale"
+msgstr "შიდა რგოლის მასშტაბ_ი"
+
+#: glade/etherape.ui:1224
+msgid "Inner ring radius as a fraction of outer ring size"
+msgstr "შიდა რგოლის რადიუსი როგორც გარე რგოლის ზომის ნაწილი"
+
+#: glade/etherape.ui:1252
+msgid "Window Size:"
+msgstr ""
+
+#: glade/etherape.ui:1266
+msgid "W x H"
+msgstr ""
+
+#: glade/etherape.ui:1293
+msgid "Display pcap _stats:"
+msgstr "pcap-ის _სტატისტიკის ჩვენება:"
+
+#: glade/etherape.ui:1306
+msgid ""
+"Set where to display pcap stats: packets received, dropped by OS buffering, "
+"and dropped by the interface or driver"
+msgstr ""
+"დაყენება, სად გამოჩნდება pcap-ის სტატისტიკა: მიღებული პაკეტები, გადაყრილი ოს-"
+"ის ბუფერის მიერ და გადაყრილი ინტერფეისის, ან დრაივერის მიერ"
+
+#: glade/etherape.ui:1338
+msgid "Export File Format:"
+msgstr ""
+
+#: glade/etherape.ui:1351
+msgid "Select the Export file format: Either XML or JSON"
+msgstr ""
+
+#: glade/etherape.ui:1383
+msgid "Node _Radius Multiplier"
+msgstr "კვანძის _რადიუსის მამრავლი"
+
+#: glade/etherape.ui:1424
+msgid "Size _Mode"
+msgstr "ზო_მის რეჟიმი"
+
+#: glade/etherape.ui:1437
+msgid ""
+"Choose how node radius and link width are calculated as a function of "
+"average traffic"
+msgstr ""
+"აირჩიეთ, როგორ ხდება კვანძის რადიუსის და კავშირის გამტარობის გამოთვლა "
+"საშუალო ტრაფიკის ფუნქციის სახით"
+
+#: glade/etherape.ui:1465
+msgid "_Hide node names"
+msgstr "_კვანძის სახელების დამალვა"
+
+#: glade/etherape.ui:1469
+msgid "Toggle whether the node names are displayed on top of the nodes"
+msgstr "გადართვა, ხდება, თუ არა კვანძის სახელების ჩვენება კვანძების თავზე"
+
+#: glade/etherape.ui:1482
+msgid "_Group unknown ports"
+msgstr "უცნობი პორტების დაჯ_გუფება"
+
+#: glade/etherape.ui:1509
+msgid "_Name Resolution"
+msgstr "სახელის ამოხს_ნა"
+
+#: glade/etherape.ui:1513
+msgid ""
+"Enable name resolution. If unchecked, all addresses are in numeric form."
+msgstr ""
+"სახელის ამოხსნის ჩართვა. თუ ჩართული არაა, ყველა მისამართი რიცხვით ფორმაში "
+"იქნება."
+
+#: glade/etherape.ui:1543
+msgid "_Capture filter"
+msgstr "_ჩაჭერის ფილტრი"
+
+#: glade/etherape.ui:1556
+msgid "Sets the capture filter"
+msgstr "დააყენებს ჩაჭერის ფილტრს"
+
+#: glade/etherape.ui:1587
+msgid "Node Label _Font"
+msgstr "კვანძის ჭდის _ფონტი"
+
+#: glade/etherape.ui:1602
+msgid "Node Label Font"
+msgstr "კვანძის ჭდის ფონტი"
+
+#: glade/etherape.ui:1628
+msgid "Node Label C_olor"
+msgstr "კვანძის ჭდის ფე_რი"
+
+#: glade/etherape.ui:1643
+msgid "Choose the color used to display node labels"
+msgstr "აირჩიეთ ფერი კვანძის ჭდეების საჩვენებლად"
+
+#: glade/etherape.ui:1644
+msgid "Pick a Color "
+msgstr "ფერის არჩევა "
+
+#: glade/etherape.ui:1669
+msgid "C_entral Node"
+msgstr "ც_ენტრალური კვანძი"
+
+#: glade/etherape.ui:1682
+msgid "Optional central node"
+msgstr "არასავალდებულო ცენტრალური კვანძი"
+
+#: glade/etherape.ui:1712
+msgid "Background Image"
+msgstr "ფონის სურათი"
+
+#: glade/etherape.ui:1723
+msgid "Use _background image"
+msgstr "ფონის გამოსახულების გამოყენე_ბა"
+
+#: glade/etherape.ui:1727
+msgid "Enable selection of a background image for the main display"
+msgstr "მთავარი ეკრანისთვის ფონის სურათის არჩევის დაშვება"
+
+#: glade/etherape.ui:1786
+msgid "Diagram"
+msgstr "დიაგრამა"
+
+#: glade/etherape.ui:1835
+msgid "A_dd row"
+msgstr "მწკრივის _დამატება"
+
+#: glade/etherape.ui:1839
+msgid ""
+"Add a new row to the list of colors that can be used to represent protocols"
+msgstr ""
+"ახალი მწკრივის დამატება ფერების სიისთვის, რომელიც პროტოკოლების წარმოსადგენად "
+"იქნება გამოყენებული"
+
+#: glade/etherape.ui:1851
+msgid "R_emove row"
+msgstr "მწკრივის _წაშლა"
+
+#: glade/etherape.ui:1855
+msgid "remove the selected row"
+msgstr "მონიშნული მწკრივის წაშლა"
+
+#: glade/etherape.ui:1870
+msgid "_Edit row"
+msgstr "მწკრივის ჩასწორ_ება"
+
+#: glade/etherape.ui:1874
+msgid "Edite the current row"
+msgstr "მიმდინარე მწკრივის ჩასწორება"
+
+#: glade/etherape.ui:1909
+msgid "Colors"
+msgstr "ფერები"
+
+#: glade/etherape.ui:1944
+msgid "Diagram Refresh _Period (ms)"
+msgstr "დიაგრამის განახლების _პერიოდი (მწმ)"
+
+#: glade/etherape.ui:1957
+msgid "Refresh diagram every this many miliseconds"
+msgstr "დიაგრამა ამ რაოდენობის მილიწამებში ერთხელ განახლდება"
+
+#: glade/etherape.ui:1987
+msgid "Averaging Time (ms)"
+msgstr "საშუალო დრო (მწმ)"
+
+#: glade/etherape.ui:1999
+msgid "Packet information is averaged for this amount of time"
+msgstr "პაკეტის ინფორმაცია ამ დროის რაოდენობაში გასაშუალოვდება"
+
+#: glade/etherape.ui:2067
+msgid ""
+"Remove this node from the diagram after this much time. 0 means never "
+"timeout."
+msgstr ""
+"ამ კვანძის წაშლა დიაგრამიდან ამ დროის შემდეგ. 0 ნიშნავს, რომ მოლოდინის ვადა "
+"არ ამოიწურება."
+
+#: glade/etherape.ui:2097 glade/etherape.ui:2219
+msgid "Links"
+msgstr "ბმულები"
+
+#: glade/etherape.ui:2110
+msgid ""
+"Remove this link from the diagram after this much time. 0 means never "
+"timeout."
+msgstr ""
+"ამ კავშირის წაშლა დიაგრამიდან ამ დროის შემდეგ. 0 ნიშნავს, რომ მოლოდინის ვადა "
+"არ ამოიწურება."
+
+#: glade/etherape.ui:2138
+msgid "<i>Diagram Timeouts (s)</i>"
+msgstr "<i>დიაგრამის მოლოდინის დრო</i>"
+
+#: glade/etherape.ui:2189
+msgid ""
+"Expire protocol statistics for a node after this much time. 0 means never "
+"timeout."
+msgstr ""
+"პროტოკოლის სტატისტიკის მოცილება კვანძიდან ამ დროის შემდეგ. 0 ნიშნავს, რომ "
+"მოლოდინის ვადა არ ამოიწურება."
+
+#: glade/etherape.ui:2232
+msgid ""
+"Remove this link from from statistics after this much time without traffic. "
+"0 means never timeout."
+msgstr ""
+"ამ კავშირის წაშლა სტატისტიკიდან ამ დროის განმავლობაში ტრაფიკის არქონისას. 0 "
+"ნიშნავს, რომ მოლოდინის ვადა არ ამოიწურება."
+
+#: glade/etherape.ui:2233
+msgid "10"
+msgstr "10"
+
+#: glade/etherape.ui:2262
+msgid "<i>Statistics Timeouts (s)</i>"
+msgstr "<i>სტატისტიკის მოლოდინის დრო</i>"
+
+#: glade/etherape.ui:2301
+msgid "Statistics"
+msgstr "სტატისტიკა"
+
+#: glade/etherape.ui:2314
+msgid "Remove this protocol from memory after this much time. "
+msgstr "პროტოკოლის წაშლა მეხსიერებიდან ამ დროის შემდეგ. "
+
+#: glade/etherape.ui:2345
+msgid "<i>Global Protocol Timeouts (s)</i>"
+msgstr "<i>გლობალური პროტოკოლის მოლოდინის ვადა</i>"
+
+#: glade/etherape.ui:2388
+msgid "Timings"
+msgstr "დრო"
+
+#: glade/etherape.ui:2418
+msgid "WWW"
+msgstr "WWW"
+
+#: glade/etherape.ui:2424
+msgid "EtherApe: assign protocol"
+msgstr "EtherApe: პროტოკოლის მინიჭება"
+
+#: glade/etherape.ui:2500
+msgid "Row _protocol name(s) ..."
+msgstr "მწკრივის _პროტოკოლის სახელ(ებ)-ი ..."
+
+#: glade/etherape.ui:2516
+msgid "Type the protocol name"
+msgstr "აკრიფეთ პროტოკოლის სახელი"
+
+#: glade/etherape.ui:2554
+msgid "Row _Color"
+msgstr "მწკრივის _ფერი"
+
+#: glade/etherape.ui:2683
+msgid "Numeric Name:"
+msgstr "რიცხვითი სახელი:"
+
+#: glade/etherape.ui:2695
+msgid "Resolved Name:"
+msgstr "ამოხსნილი სახელი:"
+
+#: glade/etherape.ui:2706
+msgid "node A"
+msgstr "კვანძი A"
+
+#: glade/etherape.ui:2717
+msgid "node B"
+msgstr "კვანძი B"
+
+#: glade/etherape.ui:2776
+msgid "Total"
+msgstr "სულ"
+
+#: glade/etherape.ui:2788
+msgid "Inbound"
+msgstr "შემომავალი"
+
+#: glade/etherape.ui:2801
+msgid "Outbound"
+msgstr "გამავალი"
+
+#: glade/etherape.ui:2814 glade/etherape.ui:3127
+msgid "Instantaneous"
+msgstr "მყისი"
+
+#: glade/etherape.ui:2826 glade/etherape.ui:3168
+msgid "Accumulated"
+msgstr "დაგროვებული"
+
+#: glade/etherape.ui:2882
+msgid "Average size"
+msgstr "საშუალო ზომა"
+
+#: glade/etherape.ui:2985
+msgid "_Show all nodes"
+msgstr "ყველა კვანძი_ს ჩვენება"
+
+#: glade/etherape.ui:2990
+msgid "Controls display of nodes timed out from diagram, but still in memory"
+msgstr ""
+"აკონტროლებს ჩვენებას კვანძებისთვის, რომლების მოლოდინის დროც ამოიწურა, მაგრამ "
+"ჯერ კიდევ მეხსიერებაშია"
+
+#: glade/etherape.ui:3050
+msgid "name"
+msgstr "სახელი"
+
+#: glade/etherape.ui:3075
+msgid "Last Heard: "
+msgstr "ბოლოს გაგებული: "
+
+#: glade/etherape.ui:3088
+msgid "label73"
+msgstr "label73"
+
+#: glade/etherape.ui:3141 glade/etherape.ui:3182
+msgid "test label"
+msgstr "სატესტო ჭდე"
+
+#: glade/etherape.ui:3212
+msgid "EtherApe: Protocols"
+msgstr "EtherApe: პროტოკოლები"

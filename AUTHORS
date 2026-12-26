@@ -1,0 +1,101 @@
+Juan Toledo	<toledo@users.sourceforge.net>
+  Original Author
+
+Vincent van Adrighem	<vincent@dirck.mine.nu>
+  Dutch translation
+
+Balló György
+  remove gnomeui dependence
+
+Ben Allen
+  Patch for -z option
+
+Bill Barth	<bbarth@users.sourceforge.net>
+  Code for static mode
+
+Fabrice Bellet
+  Patches for RedHat
+
+Christoph Brinkhaus
+  German translation    
+
+Gôrkem Cetin	<gorkem@gelecek.com.tr>
+  Turkish translation
+
+Laurent Deniel	<deniel@worldnet.fr>
+  resolv.c
+
+Lars Eggert
+  OSX patches
+
+Javier Fernandez-Sanguino Peña
+  Spanish translation
+
+David Flamand	<dflamand@gmail.com>
+  Patches for IPv6 support
+
+Glenn Feunteun   <glenn.feunteun@orange.com>
+  Background image
+
+Petr Gajdos
+  gcc 15 fixes
+
+Riccardo Ghetta <bchiara@users.sourceforge.net>
+  developer
+
+David Goldfarb
+  Nodes as 'columns' implementation
+
+Balló György
+  Arch Linux packaging, fixes
+
+Ronald W. Henderson
+  German translations, many patches and improvements
+
+Simon Kirby	<sim@neato.org>
+  dns.c
+
+Chris Leick	<c.leick@vollbio.de>
+  German translation
+
+Christoph Brinkhaus <c.brinkhaus@t-online.de>
+  German translation
+
+Pav Lucistnik
+  Several fixes
+
+Eran Mann	<eran@nbase.co.il>
+  RedHat package
+
+Patrick Matthäi
+  Debian packaging
+
+Daniel Nylander
+  Swedish translation
+  
+Frederic Peters	<fpeters@debian.org>
+  Debian package, french translation, man page
+
+Eric Stewart
+  OSX patches
+ 
+Jasper Wallace	<jasper@pointless.net>
+  pcap device autodetection
+
+Zev Weiss       <zev@bewilderbeest.net>
+  developer
+
+Ted Wright	<ted.wright@grc.nasa.gov>
+  non-overlapping display mode, link fading
+  
+Dave Yearke	<yearke@eng.buffalo.edu>
+  Patches for Solaris
+
+UNKNOWN	
+  EtherApe icon (Anybody knows who the author is?)
+
+
+If you have contributed in any way to the development
+of EtherApe and you are not properly credited, please
+tell me so that I can fix my mistake.
+
