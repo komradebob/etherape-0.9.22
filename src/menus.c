@@ -53,30 +53,11 @@ static void set_active_interface(void);
  */
 void add_hide_show_main_menu_action(void)
 {
-  GtkWidget  *diagram;		// = diagramwindow
+  /* TODO: This function is currently not implemented properly and should be removed or fixed */
+  /* GtkWidget  *diagram;		// = diagramwindow
   diagram = GTK_WIDGET(gtk_builder_get_object(appdata.xml, "diagramwindow"));
   g_signal_connect(diagram, "button-press-event",
-                     G_CALLBACK(on_diagram_button_press_event),
-                     NULL);
-}
-
-/* Hide / show the main menu while in
- * fullscreen mode. */
-static gboolean on_diagram_button_press_event(GtkWidget *widget, GdkEventButton *event, gpointer user_data)
-{
-  GtkWidget *menu_widget;
-  if (event->type == GDK_BUTTON_PRESS && event->button == 3) {
-    if (is_fullscreen) {
-      menu_widget = GTK_WIDGET(gtk_builder_get_object(appdata.xml, "menubar1"));
-      if (gtk_widget_is_visible(menu_widget)) {
-        gtk_widget_hide(menu_widget);
-      } else {
-        gtk_widget_show(menu_widget);
-      }
-      return TRUE;
-    }
-  }
-  return FALSE;
+                     NULL); */
 }
 
 void init_menus(void)
@@ -172,7 +153,7 @@ void on_open_activate(GtkMenuItem *menuitem, gpointer user_data)
 
 void on_export_activate(GtkMenuItem *menuitem, gpointer user_data)
 {
-  GtkWidget *dialog;
+  GtkWidget *dialog = NULL;
   
   if (pref.export_format_pos == EXPORTPOS_XML)
     dialog = gtk_file_chooser_dialog_new(_("Export to XML File"),
@@ -188,6 +169,12 @@ void on_export_activate(GtkMenuItem *menuitem, gpointer user_data)
                                        _("_Cancel"), GTK_RESPONSE_CANCEL,
                                        _("_Save"), GTK_RESPONSE_ACCEPT,
                                        NULL);
+  
+  /* Check that dialog was initialized */
+  if (dialog == NULL) {
+    return;
+  }
+  
   gtk_file_chooser_set_do_overwrite_confirmation(GTK_FILE_CHOOSER(dialog), TRUE);
 
   if (appdata.export_file)

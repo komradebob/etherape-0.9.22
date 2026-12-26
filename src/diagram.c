@@ -227,7 +227,6 @@ static gboolean diagram_resize_event(GtkWidget *widget,
 static gboolean on_canvas_draw(GtkWidget *widget, cairo_t *cr, gpointer data);
 static gboolean on_canvas_button_event(GtkWidget *widget, GdkEventButton *event, gpointer data);
 static gboolean on_canvas_motion_event(GtkWidget *widget, GdkEventMotion *event, gpointer data);
-static gboolean point_in_rect(gdouble x, gdouble y, GdkRectangle *rect);
 static void draw_pcap_stats(cairo_t *cr);
 
 /***************************************************************************
@@ -249,7 +248,6 @@ static void screen_to_diagram_coords(gdouble screen_x, gdouble screen_y,
 }
 
 /* Convert diagram coordinates to screen coordinates */
-static void diagram_to_screen_coords(gdouble diagram_x, gdouble diagram_y,
                                      gdouble *screen_x, gdouble *screen_y)
 {
   *screen_x = diagram_x * current_scale + current_translate_x;
@@ -284,7 +282,6 @@ void dump_stats(guint32 diff_msecs)
 }
 
 /* called when a watched object is finalized */
-static void finalize_callback(gpointer data, GObject *obj)
 {
   --canvas_obj_count;
 }
@@ -604,7 +601,6 @@ return FALSE;
 }
 
 /* Helper function to check if point is in rectangle */
-static gboolean point_in_rect(gdouble x, gdouble y, GdkRectangle *rect)
 {
   return (x >= rect->x && x <= rect->x + rect->width &&
           y >= rect->y && y <= rect->y + rect->height);

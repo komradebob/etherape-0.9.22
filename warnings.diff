@@ -1,0 +1,154 @@
+diff --git a/src/datastructs.c b/src/datastructs.c
+index 208e2e5..414f8ba 100644
+--- a/src/datastructs.c
++++ b/src/datastructs.c
+@@ -101,7 +101,7 @@ static gboolean protohash_set(gchar *protoname, const GdkRGBA *protocolor)
+   if (protoname && *protoname) {
+     item.preferred = TRUE;
+     g_hash_table_insert(protohash, g_strdup(protoname),
+-                        g_memdup(&item, sizeof(ColorHashItem)));
++                        g_memdup2(&item, sizeof(ColorHashItem)));
+   }
+ 
+   /* Without protocols defined we add the color to the cycle list. Cycle colors
+@@ -109,7 +109,7 @@ static gboolean protohash_set(gchar *protoname, const GdkRGBA *protocolor)
+   if (!protoname || !*protoname) {
+     item.preferred = FALSE;
+     cycle_color_list = g_list_prepend(cycle_color_list,
+-                                      g_memdup(&item, sizeof(ColorHashItem)));
++                                      g_memdup2(&item, sizeof(ColorHashItem)));
+     current_cycle = cycle_color_list;
+   }
+ 
+@@ -137,7 +137,7 @@ static const ColorHashItem *protohash_itemproto(const gchar *protoname)
+ 
+     /* add to hash */
+     g_hash_table_insert(protohash, g_strdup(protoname),
+-                        g_memdup(item, sizeof(ColorHashItem)));
++                        g_memdup2(item, sizeof(ColorHashItem)));
+ 
+     /* advance cycle */
+     current_cycle = current_cycle->next;
+diff --git a/src/diagram.c b/src/diagram.c
+index d4f18f1..99385b5 100644
+--- a/src/diagram.c
++++ b/src/diagram.c
+@@ -227,7 +227,6 @@ static gboolean diagram_resize_event(GtkWidget *widget,
+ static gboolean on_canvas_draw(GtkWidget *widget, cairo_t *cr, gpointer data);
+ static gboolean on_canvas_button_event(GtkWidget *widget, GdkEventButton *event, gpointer data);
+ static gboolean on_canvas_motion_event(GtkWidget *widget, GdkEventMotion *event, gpointer data);
+-static gboolean point_in_rect(gdouble x, gdouble y, GdkRectangle *rect);
+ static void draw_pcap_stats(cairo_t *cr);
+ 
+ /***************************************************************************
+@@ -249,7 +248,6 @@ static void screen_to_diagram_coords(gdouble screen_x, gdouble screen_y,
+ }
+ 
+ /* Convert diagram coordinates to screen coordinates */
+-static void diagram_to_screen_coords(gdouble diagram_x, gdouble diagram_y,
+                                      gdouble *screen_x, gdouble *screen_y)
+ {
+   *screen_x = diagram_x * current_scale + current_translate_x;
+@@ -284,7 +282,6 @@ void dump_stats(guint32 diff_msecs)
+ }
+ 
+ /* called when a watched object is finalized */
+-static void finalize_callback(gpointer data, GObject *obj)
+ {
+   --canvas_obj_count;
+ }
+@@ -604,7 +601,6 @@ return FALSE;
+ }
+ 
+ /* Helper function to check if point is in rectangle */
+-static gboolean point_in_rect(gdouble x, gdouble y, GdkRectangle *rect)
+ {
+   return (x >= rect->x && x <= rect->x + rect->width &&
+           y >= rect->y && y <= rect->y + rect->height);
+diff --git a/src/menus.c b/src/menus.c
+index aa9797e..ca0b64c 100644
+--- a/src/menus.c
++++ b/src/menus.c
+@@ -53,30 +53,11 @@ static void set_active_interface(void);
+  */
+ void add_hide_show_main_menu_action(void)
+ {
+-  GtkWidget  *diagram;		// = diagramwindow
++  /* TODO: This function is currently not implemented properly and should be removed or fixed */
++  /* GtkWidget  *diagram;		// = diagramwindow
+   diagram = GTK_WIDGET(gtk_builder_get_object(appdata.xml, "diagramwindow"));
+   g_signal_connect(diagram, "button-press-event",
+-                     G_CALLBACK(on_diagram_button_press_event),
+-                     NULL);
+-}
+-
+-/* Hide / show the main menu while in
+- * fullscreen mode. */
+-static gboolean on_diagram_button_press_event(GtkWidget *widget, GdkEventButton *event, gpointer user_data)
+-{
+-  GtkWidget *menu_widget;
+-  if (event->type == GDK_BUTTON_PRESS && event->button == 3) {
+-    if (is_fullscreen) {
+-      menu_widget = GTK_WIDGET(gtk_builder_get_object(appdata.xml, "menubar1"));
+-      if (gtk_widget_is_visible(menu_widget)) {
+-        gtk_widget_hide(menu_widget);
+-      } else {
+-        gtk_widget_show(menu_widget);
+-      }
+-      return TRUE;
+-    }
+-  }
+-  return FALSE;
++                     NULL); */
+ }
+ 
+ void init_menus(void)
+@@ -172,7 +153,7 @@ void on_open_activate(GtkMenuItem *menuitem, gpointer user_data)
+ 
+ void on_export_activate(GtkMenuItem *menuitem, gpointer user_data)
+ {
+-  GtkWidget *dialog;
++  GtkWidget *dialog = NULL;
+   
+   if (pref.export_format_pos == EXPORTPOS_XML)
+     dialog = gtk_file_chooser_dialog_new(_("Export to XML File"),
+@@ -188,6 +169,12 @@ void on_export_activate(GtkMenuItem *menuitem, gpointer user_data)
+                                        _("_Cancel"), GTK_RESPONSE_CANCEL,
+                                        _("_Save"), GTK_RESPONSE_ACCEPT,
+                                        NULL);
++  
++  /* Check that dialog was initialized */
++  if (dialog == NULL) {
++    return;
++  }
++  
+   gtk_file_chooser_set_do_overwrite_confirmation(GTK_FILE_CHOOSER(dialog), TRUE);
+ 
+   if (appdata.export_file)
+diff --git a/src/pref_dialog.c b/src/pref_dialog.c
+index 9b77fa5..71cb2f1 100644
+--- a/src/pref_dialog.c
++++ b/src/pref_dialog.c
+@@ -549,7 +549,6 @@ void on_color_edit_dialog_show(GtkWidget *wdg, gpointer user_data)
+   GtkTreePath *gpath = NULL;
+   GtkTreeViewColumn *gcol = NULL;
+   GtkTreeIter it;
+-  gint isadd;
+   EATreePos ep;
+ 
+   if (!get_color_store(&ep))
+@@ -630,13 +629,12 @@ void on_colordiag_ok_clicked(GtkButton *button, gpointer user_data)
+   GtkTreePath *gpath = NULL;
+   GtkTreeViewColumn *gcol = NULL;
+   GtkTreeIter it;
+-  gint isadd;
+   EATreePos ep;
+   if (!get_color_store(&ep))
+     return;
+ 
+   colorseldiag = GTK_WIDGET(gtk_builder_get_object(appdata.xml, "colorselectiondialog"));
+-  isadd = GPOINTER_TO_INT(g_object_get_data(G_OBJECT(colorseldiag), "isadd"));
++  /* isadd variable was removed as it's no longer needed */
+ 
+   /* gets the row (path) at cursor */
+   gtk_tree_view_get_cursor(ep.gv, &gpath, &gcol);

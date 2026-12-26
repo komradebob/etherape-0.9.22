@@ -101,7 +101,7 @@ static gboolean protohash_set(gchar *protoname, const GdkRGBA *protocolor)
   if (protoname && *protoname) {
     item.preferred = TRUE;
     g_hash_table_insert(protohash, g_strdup(protoname),
-                        g_memdup(&item, sizeof(ColorHashItem)));
+                        g_memdup2(&item, sizeof(ColorHashItem)));
   }
 
   /* Without protocols defined we add the color to the cycle list. Cycle colors
@@ -109,7 +109,7 @@ static gboolean protohash_set(gchar *protoname, const GdkRGBA *protocolor)
   if (!protoname || !*protoname) {
     item.preferred = FALSE;
     cycle_color_list = g_list_prepend(cycle_color_list,
-                                      g_memdup(&item, sizeof(ColorHashItem)));
+                                      g_memdup2(&item, sizeof(ColorHashItem)));
     current_cycle = cycle_color_list;
   }
 
@@ -137,7 +137,7 @@ static const ColorHashItem *protohash_itemproto(const gchar *protoname)
 
     /* add to hash */
     g_hash_table_insert(protohash, g_strdup(protoname),
-                        g_memdup(item, sizeof(ColorHashItem)));
+                        g_memdup2(item, sizeof(ColorHashItem)));
 
     /* advance cycle */
     current_cycle = current_cycle->next;

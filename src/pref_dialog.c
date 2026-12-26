@@ -549,7 +549,6 @@ void on_color_edit_dialog_show(GtkWidget *wdg, gpointer user_data)
   GtkTreePath *gpath = NULL;
   GtkTreeViewColumn *gcol = NULL;
   GtkTreeIter it;
-  gint isadd;
   EATreePos ep;
 
   if (!get_color_store(&ep))
@@ -630,13 +629,12 @@ void on_colordiag_ok_clicked(GtkButton *button, gpointer user_data)
   GtkTreePath *gpath = NULL;
   GtkTreeViewColumn *gcol = NULL;
   GtkTreeIter it;
-  gint isadd;
   EATreePos ep;
   if (!get_color_store(&ep))
     return;
 
   colorseldiag = GTK_WIDGET(gtk_builder_get_object(appdata.xml, "colorselectiondialog"));
-  isadd = GPOINTER_TO_INT(g_object_get_data(G_OBJECT(colorseldiag), "isadd"));
+  /* isadd variable was removed as it's no longer needed */
 
   /* gets the row (path) at cursor */
   gtk_tree_view_get_cursor(ep.gv, &gpath, &gcol);
